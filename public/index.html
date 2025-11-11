@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Contactos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📇 Agenda de Contactos</h1>
+        </header>
+
+        <main>
+            <!-- Formulario -->
+            <section class="form-section">
+                <h2 id="form-title">Agregar Contacto</h2>
+                <form id="contacto-form" enctype="multipart/form-data">
+                    <input type="hidden" id="contacto-id">
+                    
+                    <div class="form-group">
+                        <label for="nombre">Nombre *</label>
+                        <input type="text" id="nombre" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="apellidos">Apellidos *</label>
+                        <input type="text" id="apellidos" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="correo">Correo *</label>
+                        <input type="email" id="correo" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fecha_nac">Fecha de Nacimiento *</label>
+                        <input type="date" id="fecha_nac" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="foto">Foto *</label>
+                        <input type="file" id="foto" accept="image/*">
+                        <small>Formatos: JPG, PNG, GIF</small>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Guardar</button>
+                        <button type="button" class="btn btn-secondary" id="btn-cancelar">Cancelar</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Lista de contactos -->
+            <section class="contactos-section">
+                <h2>Mis Contactos</h2>
+                <div id="contactos-lista" class="contactos-grid"></div>
+                <div id="mensaje-vacio" class="mensaje-vacio">
+                    No hay contactos. ¡Agrega tu primer contacto!
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
